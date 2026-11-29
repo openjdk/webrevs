@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -723,1 +723,1 @@\n-  const JfrLeakProfilerEmitRequest& request = _queue->first();\n+  const JfrLeakProfilerEmitRequest request = _queue->first();\n","filename":"src\/hotspot\/share\/jfr\/recorder\/service\/jfrRecorderService.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
