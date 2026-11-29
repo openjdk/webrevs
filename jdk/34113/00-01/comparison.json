@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -350,1 +350,1 @@\n-    assert(remainder >= min_filler_byte_size, \"must be\");\n+    assert(remainder == 0 || remainder >= min_filler_byte_size, \"must be\");\n","filename":"src\/hotspot\/share\/cds\/aotMappedHeapWriter.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
