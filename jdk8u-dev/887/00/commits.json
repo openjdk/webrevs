@@ -1,0 +1,1 @@
+[{"commit":{"message":"8396837: [8u] C1: Too large offset in Unsafe.getAndSet intrinsic"},"files":[{"filename":"hotspot\/src\/cpu\/aarch64\/vm\/c1_LIRGenerator_aarch64.cpp"},{"filename":"hotspot\/test\/compiler\/unsafe\/TestUnsafeGetAndSet.java"}],"sha":"e6b967ed725fd28d9b6475c58b6573c732cb2b44"}]
