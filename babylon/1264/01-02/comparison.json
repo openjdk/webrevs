@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -47,1 +47,0 @@\n- * @enablePreview\n@@ -777,1 +776,1 @@\n-    static String casePatternWithCaseConstant2(int i) {\n+    static String casePatternWithCaseConstant2(Integer i) {\n","filename":"test\/jdk\/jdk\/incubator\/code\/TestSwitchExpressionOp.java","additions":1,"deletions":2,"binary":false,"changes":3,"status":"modified"}]}
