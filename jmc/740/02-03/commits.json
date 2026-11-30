@@ -1,0 +1,1 @@
+[{"commit":{"message":"JMC-8641: Made jolokia mbean cache thread safe"},"files":[{"filename":"application\/org.openjdk.jmc.jolokia\/src\/main\/java\/org\/openjdk\/jmc\/jolokia\/JmcJolokiaJmxConnection.java"}],"sha":"39fc6f5dc41087f42fc9b86dd162d16c27a19d5c"}]
