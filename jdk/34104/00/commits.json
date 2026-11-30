@@ -1,0 +1,1 @@
+[{"commit":{"message":"C2: use Assembler::load_field16 and load_consec_ones()"},"files":[{"filename":"src\/hotspot\/cpu\/ppc\/assembler_ppc.cpp"},{"filename":"src\/hotspot\/cpu\/ppc\/assembler_ppc.hpp"},{"filename":"src\/hotspot\/cpu\/ppc\/ppc.ad"}],"sha":"c603bb00500368de5a82fa2f178a5c09d904a294"}]
