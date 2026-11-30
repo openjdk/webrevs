@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -82,0 +82,1 @@\n+    CFLAGS_aix := -DGTEST_HAS_PTHREAD=1, \\\n@@ -112,0 +113,1 @@\n+    CFLAGS_aix := -DGTEST_HAS_PTHREAD=1, \\\n","filename":"make\/hotspot\/lib\/CompileGtest.gmk","additions":2,"deletions":0,"binary":false,"changes":2,"status":"modified"}]}
