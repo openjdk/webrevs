@@ -1,0 +1,1 @@
+[{"commit":{"message":"* ayang review: seperate mandatory from caused-by-policy upgrades to full gc"},"files":[{"filename":"src\/hotspot\/share\/gc\/serial\/serialHeap.cpp"},{"filename":"src\/hotspot\/share\/gc\/serial\/serialHeap.hpp"},{"filename":"test\/hotspot\/jtreg\/gc\/serial\/TestUpgradeToFullGC.java"}],"sha":"cf218e25e8e6250f0b32836900851d13e375d901"}]
