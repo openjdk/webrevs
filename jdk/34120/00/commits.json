@@ -1,0 +1,1 @@
+[{"commit":{"message":"Translate invalid ZIP LOC extra lengths to ZipException"},"files":[{"filename":"src\/java.base\/share\/classes\/java\/util\/zip\/ZipInputStream.java"},{"filename":"test\/jdk\/java\/util\/zip\/ZipInputStream\/ZipInputStreamExtraLength.java"}],"sha":"5b7c59a6d6a73c5c3b25b40f4fdd2001057b279e"}]
