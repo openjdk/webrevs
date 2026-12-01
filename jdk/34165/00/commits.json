@@ -1,0 +1,1 @@
+[{"commit":{"message":"Optimize Parallel GC forwarding iteration"},"files":[{"filename":"src\/hotspot\/share\/gc\/parallel\/parMarkBitMap.hpp"},{"filename":"src\/hotspot\/share\/gc\/parallel\/parMarkBitMap.inline.hpp"},{"filename":"src\/hotspot\/share\/gc\/parallel\/psParallelCompact.cpp"}],"sha":"b86cd698c379d6ea679c317b11c5bf453b95bc6f"}]
