@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -187,1 +187,1 @@\n-    log_debug(gc, plab)(\"Retire PLAB, unexpend unpromoted: %zu\", not_promoted * HeapWordSize);\n+    log_debug(gc, plab)(\"Retire PLAB, unexpend unpromoted: %zu\", not_promoted);\n","filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahPLAB.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
