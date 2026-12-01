@@ -1,0 +1,1 @@
+[{"commit":{"message":"Wrong hash computation in ECPoint and ECFieldF2m."},"files":[{"filename":"src\/java.base\/share\/classes\/java\/security\/spec\/ECFieldF2m.java"},{"filename":"src\/java.base\/share\/classes\/java\/security\/spec\/ECPoint.java"}],"sha":"cfe77d07fc87c2778b3d7088eb6087cf6ddbb91d"}]
