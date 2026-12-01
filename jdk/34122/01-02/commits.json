@@ -1,0 +1,1 @@
+[{"commit":{"message":"Extend ZIP64 regression test to cover negative offsets"},"files":[{"filename":"test\/jdk\/java\/util\/zip\/ZipFile\/NegativeZip64CentralDirectorySize.java"}],"sha":"46b2567549ccaff9a98368dc47a4eb1ba83484ff"}]
