@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -76,0 +76,1 @@\n+    \/\/ In higher versions, this benchmark iterates a row of namedGroups for TLS 1.3.\n","filename":"test\/micro\/org\/openjdk\/bench\/java\/security\/SSLHandshake.java","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
