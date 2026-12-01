@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -261,1 +261,0 @@\n-  assert(!is_disabled(), \"invariant\");\n","filename":"src\/hotspot\/share\/jfr\/recorder\/jfrRecorder.cpp","additions":0,"deletions":1,"binary":false,"changes":1,"status":"modified"}]}
