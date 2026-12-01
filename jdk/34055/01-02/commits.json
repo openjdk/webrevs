@@ -1,0 +1,1 @@
+[{"commit":{"message":"JDK-8398216 [perf] opto compiler should support mask reg limits"},"files":[{"filename":"src\/hotspot\/share\/opto\/chaitin.cpp"},{"filename":"src\/hotspot\/share\/opto\/chaitin.hpp"},{"filename":"src\/hotspot\/share\/opto\/ifg.cpp"}],"sha":"ce521b19d512bdf37040a23f847eb4b4a142671d"}]
