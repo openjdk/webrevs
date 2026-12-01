@@ -1,0 +1,1 @@
+[{"commit":{"message":"Backout JDK-6726690 fix"},"files":[{"filename":"src\/java.desktop\/share\/classes\/javax\/swing\/SwingUtilities.java"},{"filename":"test\/jdk\/javax\/swing\/SwingUtilities\/UIMapTest.java"}],"sha":"cd05e5a4b7bb2191db0ac604033bb99c478b5ae8"}]
