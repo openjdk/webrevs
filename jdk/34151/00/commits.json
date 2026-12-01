@@ -1,0 +1,1 @@
+[{"commit":{"message":"RISC-V: Remove redundant trailing fence from C1 atomic operations"},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/c1_LIRAssembler_riscv.cpp"}],"sha":"7f523be2caa393bdb1474a4887dea8113deebe78"}]
