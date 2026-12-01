@@ -1,0 +1,1 @@
+[{"commit":{"message":"8398552: Crash for a malformed parameter using enum"},"files":[{"filename":"src\/jdk.compiler\/share\/classes\/com\/sun\/tools\/javac\/parser\/JavacParser.java"},{"filename":"test\/langtools\/tools\/javac\/recovery\/MemberEnterRecovery.java"}],"sha":"eb77bb7c6895c3e9aa6fb92dc4f141b230df1210"}]
