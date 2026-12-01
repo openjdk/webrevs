@@ -1,0 +1,1 @@
+[{"commit":{"message":"C2: simplify addr_mark in LoadNode::Ideal_load_common since narrow oops are not pointers."},"files":[{"filename":"src\/hotspot\/share\/opto\/memnode.cpp"}],"sha":"6280b0853371f0131e79330983ae32f968b7d807"}]
