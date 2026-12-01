@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -163,0 +163,1 @@\n+        cos.write32(entry.length)\n","filename":"src\/java.security.jgss\/share\/classes\/sun\/security\/krb5\/internal\/AuthorizationData.java","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
