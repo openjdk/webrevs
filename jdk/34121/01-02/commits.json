@@ -1,0 +1,1 @@
+[{"commit":{"message":"Handle oversized ZIP entry names"},"files":[{"filename":"src\/java.base\/share\/classes\/java\/util\/zip\/ZipInputStream.java"},{"filename":"test\/jdk\/java\/util\/zip\/ZipInputStream\/ZipInputStreamExtraLength.java"}],"sha":"a0c4269fa59f8666f3968700b2a7a58fb598e17f"}]
