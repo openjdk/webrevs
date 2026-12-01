@@ -1,0 +1,1 @@
+[{"commit":{"message":"8392414: missing bounds checks that may allow out-of-bounds reads in awt\/X11\/MotifDnDConstants method getTargetListTable"},"files":[{"filename":"src\/java.desktop\/unix\/classes\/sun\/awt\/X11\/MotifDnDConstants.java"},{"filename":"test\/jdk\/java\/awt\/dnd\/MotifTargetListTable.java"}],"sha":"313403f1820365910ab2d154893f08f85c6a3f59"}]
