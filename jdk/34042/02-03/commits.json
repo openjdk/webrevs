@@ -1,0 +1,1 @@
+[{"commit":{"message":"Exclude java.lang.Thread::isVirtual from Method Tracing"},"files":[{"filename":"src\/jdk.jfr\/share\/classes\/jdk\/jfr\/internal\/tracing\/ExcludeList.java"}],"sha":"bc4f2243b466cb093caa542f996a90aacab2d7ee"}]
