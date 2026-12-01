@@ -1,0 +1,1 @@
+[{"commit":{"message":"8398751: BarrierSetC2::compute_liveness_at_stubs() allocates wrong number of memory with NEW_ARENA_ARRAY"},"files":[{"filename":"src\/hotspot\/share\/gc\/shared\/c2\/barrierSetC2.cpp"}],"sha":"b54cc140417241d758c1a0f2e50a469b267a70d3"}]
