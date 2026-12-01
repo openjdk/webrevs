@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -982,1 +982,1 @@\n-  if (base->is_Mach() && base->as_Mach()->ideal_Opcode() == Op_AddP) {\n+  if (is_concrete(offset) && base->is_Mach() && base->as_Mach()->ideal_Opcode() == Op_AddP) {\n","filename":"src\/hotspot\/share\/gc\/shared\/c2\/barrierSetC2.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
