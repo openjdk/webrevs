@@ -1,0 +1,1 @@
+[{"commit":{"message":"Remove rset chunk batching (testing shows no value here)"},"files":[{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahMark.cpp"},{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahMark.hpp"},{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoah_globals.hpp"}],"sha":"7afc29eca2e168efc4e51b4e846d298a0386d56e"}]
