@@ -1,0 +1,1 @@
+[{"commit":{"message":"8398522: [Shenandoah] assert(young_generation->get_evacuation_reserve() >= collection_set->get_live_bytes_in_untenurable_regions() * ShenandoahEvacWaste) failed"},"files":[{"filename":"src\/hotspot\/share\/gc\/shenandoah\/heuristics\/shenandoahOldHeuristics.cpp"}],"sha":"5a8d173cf99a27dea4c87ca99e9580edfe7cb064"}]
