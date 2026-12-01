@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -121,1 +121,1 @@\n-  return _page_allocator.current_max_capacity(false \/* before_stall *\/);\n+  return _page_allocator.current_max_capacity(false \/* must_include_caches *\/);\n","filename":"src\/hotspot\/share\/gc\/z\/zHeap.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
