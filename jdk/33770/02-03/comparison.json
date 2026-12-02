@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -115,1 +115,1 @@\n-\/\/ non-Java thread waiting on a raw monitor, those cases relay on usage\n+\/\/ non-Java thread waiting on a raw monitor, those cases rely on usage\n","filename":"src\/hotspot\/share\/runtime\/park.hpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
