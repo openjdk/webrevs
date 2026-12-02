@@ -1,0 +1,1 @@
+[{"commit":{"message":"Fix compile when INCLUDE_CDS_JAVA_HEAP is false"},"files":[{"filename":"src\/hotspot\/share\/cds\/aotCacheAccess.cpp"},{"filename":"src\/hotspot\/share\/cds\/aotCacheAccess.hpp"}],"sha":"546c25de4a8eab2d43ea1735d8f79ed72d166776"}]
