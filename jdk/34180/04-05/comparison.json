@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -6002,1 +6002,0 @@\n-    \/\/ Not flat -> don't care.\n@@ -6092,1 +6091,0 @@\n-    \/\/ Not flat -> don't care.\n","filename":"src\/hotspot\/share\/opto\/type.cpp","additions":0,"deletions":2,"binary":false,"changes":2,"status":"modified"}]}
