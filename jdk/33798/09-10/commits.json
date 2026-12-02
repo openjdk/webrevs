@@ -1,0 +1,1 @@
+[{"commit":{"message":"Moving diff-log from filemap.cpp to AOTCodeCache::Config::verify()"},"files":[{"filename":"src\/hotspot\/share\/cds\/filemap.cpp"},{"filename":"src\/hotspot\/share\/code\/aotCodeCache.cpp"}],"sha":"3c12ac0c8d28b4b2b3c49442e71d938f732d810e"}]
