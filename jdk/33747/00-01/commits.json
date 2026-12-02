@@ -1,0 +1,1 @@
+[{"commit":{"message":"8396497: RISC-V: Optimize small conjoint HeapWord copies\n\nLocal evaluation of the small conjoint copy implementation developed with OpenAI Codex."},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/copy_riscv.hpp"},{"filename":"src\/hotspot\/os_cpu\/linux_riscv\/copy_linux_riscv.S"}],"sha":"4afd7aba333d3d4475623814d87967583881b0b0"}]
