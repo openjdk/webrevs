@@ -1,0 +1,1 @@
+[{"commit":{"message":"Consolidate various validation calls to validate_aot_class_linking()\n\nSigned-off-by: Ashutosh Mehra <asmehra@redhat.com>"},"files":[{"filename":"src\/hotspot\/share\/cds\/aotMetaspace.cpp"},{"filename":"src\/hotspot\/share\/cds\/filemap.cpp"}],"sha":"86e14fdb64a9902ac3a8a42bdb445369e6b0d796"}]
