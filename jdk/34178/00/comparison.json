@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -6774,0 +6774,2 @@\n+    \/\/ Double q to match Java and preserve the expected coefficient range\n+    __ addv(vc_3, __ T8H, vc_3, vc_3);\n","filename":"src\/hotspot\/cpu\/aarch64\/stubGenerator_aarch64.cpp","additions":2,"deletions":0,"binary":false,"changes":2,"status":"modified"}]}
