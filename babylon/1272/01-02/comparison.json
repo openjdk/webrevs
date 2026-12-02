@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -419,0 +419,1 @@\n+     * This applies a default rounding mode which is round to nearest with ties to even.\n","filename":"hat\/core\/src\/main\/java\/hat\/types\/Tile.java","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
