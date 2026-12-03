@@ -1,0 +1,1 @@
+[{"commit":{"message":"Remove unused C1 boolean conditional move cases"},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/c1_LIRAssembler_riscv.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/c1\/TestCMoveBoolean.java"}],"sha":"bd3dbf0bca25bc1dc84e07558d0627e3be88bd77"}]
