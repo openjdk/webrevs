@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -121,1 +121,1 @@\n- * extends {@code value} and is not a subinterface of {@link PrimitiveValue}.\n+ * extends {@link Value} and is not a subinterface of {@link PrimitiveValue}.\n","filename":"src\/jdk.jdi\/share\/classes\/com\/sun\/jdi\/Value.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
