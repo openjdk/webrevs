@@ -1,0 +1,1 @@
+[{"commit":{"message":"Add a cap to worker threads based on physical memory"},"files":[{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahArguments.cpp"},{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahArguments.hpp"}],"sha":"2fc39eea225cab3a3b0efb800c65bb38e3e6358b"}]
