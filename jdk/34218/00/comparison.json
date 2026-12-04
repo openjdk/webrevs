@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -36,1 +36,1 @@\n- * @run main\/othervm -Xbatch -XX:-TieredCompilation\n+ * @run main\/othervm -Xbatch -XX:-TieredCompilation -XX:ReservedCodeCacheSize=256m\n","filename":"test\/hotspot\/jtreg\/compiler\/valhalla\/valuetypes\/TestScalarizedCallingConventionLimits.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
