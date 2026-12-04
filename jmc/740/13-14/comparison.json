@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -106,1 +106,2 @@\n-\t\t\tmBeanInfo = modifiedMBeanInfo;\n+\t\t\tthis.mbeanInfoCache.put(name, modifiedMBeanInfo);\n+\t\t\treturn modifiedMBeanInfo;\n","filename":"application\/org.openjdk.jmc.jolokia\/src\/main\/java\/org\/openjdk\/jmc\/jolokia\/JmcJolokiaJmxConnection.java","additions":2,"deletions":1,"binary":false,"changes":3,"status":"modified"}]}
