@@ -1,0 +1,1 @@
+[{"commit":{"message":"ignore parameter and remove check from NioSocketImpl"},"files":[{"filename":"src\/java.base\/share\/classes\/java\/net\/SocketImpl.java"},{"filename":"src\/java.base\/share\/classes\/sun\/nio\/ch\/NioSocketImpl.java"},{"filename":"test\/jdk\/java\/net\/SocketImpl\/BadUsages.java"}],"sha":"b158bf8edabcb3a00de4fe8fbfb1da5175a53231"}]
