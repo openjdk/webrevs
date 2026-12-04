@@ -1,0 +1,1 @@
+[{"commit":{"message":"8397957: disable macOS saved-state restoration for unbundled command-line java"},"files":[{"filename":"src\/java.desktop\/macosx\/native\/libosxapp\/NSApplicationAWT.m"},{"filename":"test\/jdk\/java\/awt\/color\/ICC_Profile\/GetProfileDataAfterTransform.java"}],"sha":"8a62b079ad22bd69992c6a866c802db15529aec1"}]
