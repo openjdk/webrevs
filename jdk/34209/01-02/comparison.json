@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -88,2 +88,1 @@\n-     * @param      ignored  the parameter will always be passed {@code true}; and can be\n-     *                      ignored\n+     * @param      ignored  can be ignored\n","filename":"src\/java.base\/share\/classes\/java\/net\/SocketImpl.java","additions":1,"deletions":2,"binary":false,"changes":3,"status":"modified"}]}
