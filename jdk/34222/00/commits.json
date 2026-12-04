@@ -1,0 +1,1 @@
+[{"commit":{"message":"8397264: Superfluous warning messages when recording a very large Exception"},"files":[{"filename":"src\/hotspot\/share\/utilities\/events.cpp"},{"filename":"test\/hotspot\/jtreg\/runtime\/exceptionMsgs\/LongExceptionEventLogTest.java"}],"sha":"b6d774cb87c51f11b83f6eca59366b41b4341aaa"}]
