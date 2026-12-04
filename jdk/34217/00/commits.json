@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399072: HotSpot copies SourceDebugExtension before validating its length"},"files":[{"filename":"src\/hotspot\/share\/classfile\/classFileParser.cpp"},{"filename":"test\/hotspot\/jtreg\/runtime\/classFileParser\/TruncatedSourceDebugExtension.java"}],"sha":"088c007f3fcaf6d40fc24f9fb091577a18ad648c"}]
