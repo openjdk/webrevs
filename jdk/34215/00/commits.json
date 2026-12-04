@@ -1,0 +1,1 @@
+[{"commit":{"message":"8364043: C2 does not optimize String.charAt loop well"},"files":[{"filename":"src\/java.base\/share\/classes\/java\/lang\/AbstractStringBuilder.java"},{"filename":"src\/java.base\/share\/classes\/java\/lang\/StringUTF16.java"}],"sha":"f5b6d8c672bf7bf9b2a759aea089d33402bf8b9d"}]
