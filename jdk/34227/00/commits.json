@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399100: RISC-V: fix typo in ZBarrierSetAssembler::check_oop()"},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/gc\/z\/zBarrierSetAssembler_riscv.cpp"}],"sha":"d97acc5b1d490a5ab8dcaf9aed28c7d44839f18b"}]
