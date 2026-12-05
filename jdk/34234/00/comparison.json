@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -4912,0 +4912,1 @@\n+    assert_different_registers(addr, t0);                                                   \\\n","filename":"src\/hotspot\/cpu\/riscv\/macroAssembler_riscv.cpp","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
