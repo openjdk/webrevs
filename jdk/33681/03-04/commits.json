@@ -1,0 +1,1 @@
+[{"commit":{"message":"8394682: ZGC: `MetadataAllocationRequest` are not processed with `-ClassUnloading`"},"files":[{"filename":"src\/hotspot\/share\/gc\/z\/zCollectedHeap.cpp"},{"filename":"src\/hotspot\/share\/gc\/z\/zUnload.cpp"},{"filename":"test\/hotspot\/jtreg\/gc\/z\/TestMetaspaceWithClassUnloadingDisabled.java"}],"sha":"6d5d8c3c704b9fe084975d2e2d590c0e88edd4ec"}]
