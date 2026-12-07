@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -61,0 +61,1 @@\n+        \/\/ Define enough classes to force expansion of the metaspace, so we hit the high-watermark check.\n","filename":"test\/hotspot\/jtreg\/gc\/metaspace\/TestMetaspaceAlignment.java","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
