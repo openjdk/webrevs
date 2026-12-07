@@ -1,0 +1,1 @@
+[{"commit":{"message":"RISC-V: Reduce pointer updates in the BigInteger mulAdd intrinsic\n\nCo-authored-by: gong-flying <gongxiaofei24@iscas.ac.cn>"},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/macroAssembler_riscv.cpp"}],"sha":"3516fe6c83663c97fe4ed1f1a0f7bb5bf167bc0a"}]
