@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -47,1 +47,1 @@\n-    : _holder(m->method_holder()), _method_id(m->method_idnum()) { }\n+    : _holder(m->method_holder()), _method_id(m->orig_method_idnum()) { }\n","filename":"src\/hotspot\/share\/classfile\/defaultMethods.hpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
