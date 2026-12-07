@@ -1,0 +1,1 @@
+[{"commit":{"message":"End-of-cycle GC wakeup can be lost, track which GCs we handled"},"files":[{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahUncommitThread.cpp"},{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahUncommitThread.hpp"}],"sha":"d0c77d6fa47dc7de4ca823e28db9f8d80c8e1a78"}]
