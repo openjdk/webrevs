@@ -1,0 +1,1 @@
+[{"commit":{"message":"Avoiding creation of unnecessary nodes for the insertion positions while copying constant strings."},"files":[{"filename":"src\/hotspot\/share\/opto\/stringopts.cpp"}],"sha":"309ca9f6e4b99b78485d558d6d85ac41e4de52e2"}]
