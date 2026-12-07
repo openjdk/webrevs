@@ -1,0 +1,1 @@
+[{"commit":{"message":"Exclude TestSharedCloseDeopts.java when running with -XX:+DeoptimizeALot"},"files":[{"filename":"test\/jdk\/java\/foreign\/TestSharedCloseDeopts.java"}],"sha":"f8269dbd0fa5f1500f0d9e3cb7beda2f72712db8"}]
