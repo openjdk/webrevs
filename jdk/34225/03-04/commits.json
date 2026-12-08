@@ -1,0 +1,1 @@
+[{"commit":{"message":"Switch from a point check on minimum_desired_capacity to range check on\nthe proposed expand_bytes value. Also improve the assert to give relevant values."},"files":[{"filename":"src\/hotspot\/share\/memory\/metaspace.cpp"}],"sha":"6bdd9783d36fe6652334bdc69b6ee1e62e16a556"}]
