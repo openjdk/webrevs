@@ -1,0 +1,1 @@
+[{"commit":{"message":"8394833: Parallel: Restrict pretouch workers to the VM thread\n\nAvoid lock violation assertion triggered by Java main thread\nwaiting for new workers."},"files":[{"filename":"test\/hotspot\/jtreg\/gc\/parallel\/TestPreTouchWithExpandingHeap.java"}],"sha":"d6c412a07332e29c4f4d174310b7b8840ab342f6"}]
