@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399167: RISC-V: Optimize RVV Base64 encoding\n\nUse fused vector index generation and register-resident alphabet lookup for VLEN >= 256. Keep the register-LUT path for inputs of at least 48 bytes so setup cost is recovered."},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/stubGenerator_riscv.cpp"}],"sha":"2dc6f3edeef2e3973f151af9709129298daba596"}]
