@@ -1,0 +1,1 @@
+[{"commit":{"message":"Merge upstream\/master into JDK-8399235"},"files":[],"sha":"932e8ebd922b903d18f3203c1c08d540a77ed02f"},{"commit":{"message":"8399235: RISC-V: Remove C2 immediate-operand rules for atomic get-and-add"},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/riscv.ad"}],"sha":"3a20b235893553289b5cb100700d9ed33751440a"}]
