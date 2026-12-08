@@ -1,0 +1,1 @@
+[{"commit":{"message":"Mark truncated exception messages in the event log"},"files":[{"filename":"src\/hotspot\/share\/utilities\/events.cpp"},{"filename":"test\/hotspot\/jtreg\/runtime\/exceptionMsgs\/LongExceptionEventLogTest.java"}],"sha":"72c4df1e0a719f8ab87109410e28f1acbf5a84d8"}]
