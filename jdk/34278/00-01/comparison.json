@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -210,0 +210,1 @@\n+            dlclose(hModule);\n@@ -219,0 +220,1 @@\n+        dlclose(hModule);\n","filename":"src\/jdk.crypto.cryptoki\/unix\/native\/libj2pkcs11\/p11_md.c","additions":2,"deletions":0,"binary":false,"changes":2,"status":"modified"}]}
