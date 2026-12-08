@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -977,0 +977,5 @@\n+`VM.security_properties`\n+:   Print `java.security.Security` properties.\n+\n+    Impact: Low\n+\n","filename":"src\/jdk.jcmd\/share\/man\/jcmd.md","additions":5,"deletions":0,"binary":false,"changes":5,"status":"modified"}]}
