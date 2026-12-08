@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399286: javac reports a preview warning only for the qualified enum switch label"},"files":[{"filename":"src\/jdk.compiler\/share\/classes\/com\/sun\/tools\/javac\/comp\/Attr.java"},{"filename":"test\/langtools\/tools\/javac\/preview\/PreviewLint.java"}],"sha":"1d0b0c1d899414cb64f3ba546c1ac64f12134dfe"}]
