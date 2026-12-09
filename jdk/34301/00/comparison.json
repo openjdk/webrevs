@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -669,0 +669,4 @@\n+  if (_writer == nullptr) {\n+    set_error(\"Could not allocate writer\");\n+    return;\n+  }\n@@ -2912,0 +2916,1 @@\n+    delete compressor;\n","filename":"src\/hotspot\/share\/services\/heapDumper.cpp","additions":5,"deletions":0,"binary":false,"changes":5,"status":"modified"}]}
