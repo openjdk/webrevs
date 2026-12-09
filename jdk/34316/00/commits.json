@@ -1,0 +1,1 @@
+[{"commit":{"message":"Do not run single gen test when +UseShenandoahGC is given as jtreg option and no gc mode is specified."},"files":[{"filename":"test\/jdk\/java\/lang\/management\/MemoryMXBean\/MemoryTest.java"}],"sha":"0a8d8037fd0d4b0efd68835f80867c1f54e0f2d7"}]
