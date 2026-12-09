@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399263: metaspace OOME with heapdump and no CDS fails assert(k != nullptr) failed: klass not loaded"},"files":[{"filename":"src\/hotspot\/share\/utilities\/debug.cpp"}],"sha":"3bf63dbd03f1b647dc1dd7bf0103822175ec44b0"}]
