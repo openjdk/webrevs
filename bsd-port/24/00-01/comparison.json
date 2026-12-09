@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -445,1 +445,1 @@\n-  char **argv = NEW_C_HEAP_ARRAY_RETURN_NULL(char*, length, mtInternal);\n+  char **argv = (char**) NEW_C_HEAP_ARRAY_RETURN_NULL(char, length, mtInternal);\n@@ -461,0 +461,1 @@\n+  FREE_C_HEAP_ARRAY(argv);\n","filename":"src\/hotspot\/os\/bsd\/os_perf_bsd.cpp","additions":2,"deletions":1,"binary":false,"changes":3,"status":"modified"}]}

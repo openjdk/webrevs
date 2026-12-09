@@ -1,0 +1,1 @@
+[{"commit":{"message":"Fix memory leak in network_utilization on OpenBSD\n\nThis work is sponsored by The FreeBSD Foundation\n\nCo-authored-by: David CARLIER <devnexen@gmail.com>"},"files":[{"filename":"src\/hotspot\/os\/bsd\/os_perf_bsd.cpp"}],"sha":"17ebf85652713b7c85101c2351f52a86f16c6f0b"}]
