@@ -1,0 +1,1 @@
+[{"commit":{"message":"Use local copies of sdCurrent\/sdAccel to avoid races with displayChanged()"},"files":[{"filename":"src\/java.desktop\/share\/classes\/sun\/awt\/image\/VolatileSurfaceManager.java"}],"sha":"7a99ffb8d152e968e7c27d9585b54b7fff0df088"}]
