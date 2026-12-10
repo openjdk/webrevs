@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399044: Adjust TLS named group order"},"files":[{"filename":"src\/java.base\/share\/classes\/sun\/security\/ssl\/NamedGroup.java"},{"filename":"test\/jdk\/javax\/net\/ssl\/ExtendedSSLSession\/NamedGroupTestData.java"},{"filename":"test\/jdk\/sun\/security\/ssl\/DHKeyExchange\/DHEKeySizing.java"}],"sha":"caca24dbf043a792493df9ea853427e91049c44b"}]
