@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -4821,1 +4821,1 @@\n-  if (n->Opcode() == Op_FastLock || n->Opcode() == Op_FastUnlock) {\n+  if (n->is_FastLock() || n->is_FastUnlock()) {\n","filename":"src\/hotspot\/share\/opto\/compile.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
