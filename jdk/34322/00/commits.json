@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399581: Namespace-aware parser accepts leading-colon QNames"},"files":[{"filename":"src\/java.xml\/share\/classes\/com\/sun\/org\/apache\/xerces\/internal\/impl\/XMLEntityScanner.java"},{"filename":"test\/jaxp\/javax\/xml\/jaxp\/unittest\/parsers\/LeadingColonQName.java"}],"sha":"d08743d8e7e668caa41cde321ce8158ee1914ea9"}]
