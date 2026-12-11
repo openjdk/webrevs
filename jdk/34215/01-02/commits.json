@@ -1,0 +1,1 @@
+[{"commit":{"message":"Force inline StringLatin1.charAt and extend test"},"files":[{"filename":"src\/java.base\/share\/classes\/java\/lang\/StringLatin1.java"},{"filename":"test\/hotspot\/jtreg\/compiler\/inlining\/TestStringCharAtInlining.java"}],"sha":"f282ea5b356dc24903d0dcb0ec58c1d9e5bd8449"}]
