@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399602: Parallel: Remove unused _bitmap member in MoveAndUpdateClosure"},"files":[{"filename":"src\/hotspot\/share\/gc\/parallel\/psParallelCompact.cpp"},{"filename":"src\/hotspot\/share\/gc\/parallel\/psParallelCompact.hpp"}],"sha":"2832ef4cccf5473086917e6b28e24879061d881b"}]
