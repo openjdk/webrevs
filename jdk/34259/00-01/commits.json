@@ -1,0 +1,1 @@
+[{"commit":{"message":"Rename other existing 'xxx_narrow_klass' functions to 'xxx_narrow_klass_const'."},"files":[{"filename":"src\/hotspot\/cpu\/s390\/macroAssembler_s390.cpp"},{"filename":"src\/hotspot\/cpu\/s390\/macroAssembler_s390.hpp"},{"filename":"src\/hotspot\/cpu\/s390\/nativeInst_s390.cpp"}],"sha":"b5ce1e6379db0e4ed7380468e8db9d4287f3d1b1"}]
