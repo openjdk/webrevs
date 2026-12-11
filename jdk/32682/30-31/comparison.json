@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -97,0 +97,1 @@\n+    next_uncommit = DBL_MAX;\n@@ -108,1 +109,1 @@\n-        next_uncommit = MIN2(next_uncommit, r->uncommit_time());\n+        next_uncommit = MIN2(next_uncommit, uncommit_time);\n","filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahUncommitThread.cpp","additions":2,"deletions":1,"binary":false,"changes":3,"status":"modified"}]}
