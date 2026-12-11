@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -55,0 +55,2 @@\n+    bool replan_only = false;\n+\n@@ -75,0 +77,1 @@\n+        replan_only = true;\n@@ -146,1 +149,1 @@\n-    if (plan_uncommit == 0) {\n+    if (replan_only || plan_uncommit == 0) {\n","filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahUncommitThread.cpp","additions":4,"deletions":1,"binary":false,"changes":5,"status":"modified"}]}
