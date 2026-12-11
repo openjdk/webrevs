@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399749: Malformed JCEKS entries cause unchecked exceptions during KeyStore.load"},"files":[{"filename":"src\/java.base\/share\/classes\/com\/sun\/crypto\/provider\/JceKeyStore.java"},{"filename":"test\/jdk\/com\/sun\/crypto\/provider\/KeyStore\/JceKeyStoreLoadUncheckedTest.java"}],"sha":"d1035521c076b24deaeab7befdfeb8b8d0a13b77"}]
