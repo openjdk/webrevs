@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -36,0 +36,1 @@\n+#include \"runtime\/init.hpp\"\n@@ -299,1 +300,1 @@\n-  WorkerThreads* workers = Thread::current()->is_VM_thread()\n+  WorkerThreads* workers = is_init_completed()\n","filename":"src\/hotspot\/share\/gc\/parallel\/psYoungGen.cpp","additions":2,"deletions":1,"binary":false,"changes":3,"status":"modified"}]}
