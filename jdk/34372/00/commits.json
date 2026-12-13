@@ -1,0 +1,1 @@
+[{"commit":{"message":"[Valhalla] C2: checkcast to an unrelated value class replaces a nullable value object with a null object of the target class"},"files":[{"filename":"src\/hotspot\/share\/opto\/graphKit.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/valhalla\/valuetypes\/TestUnrelatedValueClassCast.java"}],"sha":"dd3fe46d2b558c4c5c097e1377c821c9bdd38176"}]
