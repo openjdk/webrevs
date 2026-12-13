@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -2903,3 +2903,0 @@\n-#ifdef USELABELS\n-    check_for_exception:\n-#endif\n@@ -2914,0 +2911,1 @@\n+#ifdef USELABELS\n@@ -2915,0 +2913,1 @@\n+#endif\n","filename":"src\/hotspot\/share\/interpreter\/zero\/bytecodeInterpreter.cpp","additions":2,"deletions":3,"binary":false,"changes":5,"status":"modified"}]}
