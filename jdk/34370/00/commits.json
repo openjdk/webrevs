@@ -1,0 +1,1 @@
+[{"commit":{"message":"A build without C2 fails with clang on the MethodHot comparison in CodeCache::heap_available()"},"files":[{"filename":"src\/hotspot\/share\/code\/codeCache.cpp"}],"sha":"921889f7a08c5770be8e9b5f582243b0d7feab55"}]
