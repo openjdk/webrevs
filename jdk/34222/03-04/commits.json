@@ -1,0 +1,1 @@
+[{"commit":{"message":"Bound class name and file in exception event records"},"files":[{"filename":"src\/hotspot\/share\/utilities\/events.cpp"},{"filename":"test\/hotspot\/jtreg\/runtime\/exceptionMsgs\/LongExceptionEventLogTest.java"}],"sha":"e55f53d8b64d1f939fd65bacfb6298aa40c482f0"}]
