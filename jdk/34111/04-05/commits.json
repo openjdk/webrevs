@@ -1,0 +1,1 @@
+[{"commit":{"message":"Revert \"Fix inst arguments passed to PhiNode in split_thru_phi\"\n\nThis reverts commit 7a443a3cbbdd1471e2b2ef0f363b0a0983789104."},"files":[{"filename":"src\/hotspot\/share\/opto\/loopopts.cpp"}],"sha":"9976194eab200b9a8c6b3e6c7b25ba8d45186368"}]
