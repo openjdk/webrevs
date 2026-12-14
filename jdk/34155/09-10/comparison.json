@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -33,0 +33,3 @@\n+ * When a method is declared with return type {@code void}, the method does not\n+ * return a value, and {@link Method#returnType()} returns an implementor of\n+ * this interface.\n","filename":"src\/jdk.jdi\/share\/classes\/com\/sun\/jdi\/VoidType.java","additions":3,"deletions":0,"binary":false,"changes":3,"status":"modified"}]}
