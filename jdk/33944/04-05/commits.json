@@ -1,0 +1,1 @@
+[{"commit":{"message":"reattach() is pessimisation for flush()"},"files":[{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahTaskqueue.cpp"},{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahTaskqueue.hpp"},{"filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahTaskqueue.inline.hpp"}],"sha":"589ef225a9b97e857a10cec4892e2055ee40c3e2"}]
