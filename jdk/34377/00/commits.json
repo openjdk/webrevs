@@ -1,0 +1,1 @@
+[{"commit":{"message":"Fix subword vector shifts and abs incorrectly using wrong type"},"files":[{"filename":"src\/hotspot\/share\/opto\/superword.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/loopopts\/superword\/TestCompatibleUseDefTypeSize.java"}],"sha":"abf8e8bb0168884161f495b05011ac25d682fb45"}]
