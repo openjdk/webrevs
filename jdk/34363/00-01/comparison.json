@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -645,2 +645,0 @@\n-        \/\/ Out of the stripe loop, or the next stripe is computed from a\n-        \/\/ null p and the cleanup for it releases [0, stripe_len).\n","filename":"test\/hotspot\/gtest\/runtime\/test_os.cpp","additions":0,"deletions":2,"binary":false,"changes":2,"status":"modified"}]}
