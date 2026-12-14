@@ -1,0 +1,1 @@
+[{"commit":{"message":"fix: remove x86 -fPIC override\n\nRemove JDK-6454213 optimization.\nOpenJDK no longer supports hotspot vm for x86."},"files":[{"filename":"make\/hotspot\/lib\/JvmOverrideFiles.gmk"}],"sha":"ec4b91cf5fff940920fc24abae6bb20c121b99cb"}]
