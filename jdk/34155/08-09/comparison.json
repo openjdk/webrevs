@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -29,1 +29,1 @@\n- * The type of all  <code>void<\/code> values accessed in the target VM. \n+ * The type of all  <code>void<\/code> values accessed in the target VM.\n","filename":"src\/jdk.jdi\/share\/classes\/com\/sun\/jdi\/VoidType.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
