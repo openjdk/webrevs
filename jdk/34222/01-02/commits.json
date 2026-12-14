@@ -1,0 +1,1 @@
+[{"commit":{"message":"Elide the middle of long exception messages in the event log"},"files":[{"filename":"src\/hotspot\/share\/utilities\/events.cpp"},{"filename":"test\/hotspot\/jtreg\/runtime\/exceptionMsgs\/LongExceptionEventLogTest.java"}],"sha":"a968e03f2f689dd0d64db33ecde878413a3dcf32"}]
