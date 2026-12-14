@@ -1,0 +1,1 @@
+[{"commit":{"message":"8398691: Verifier skips ACC_BRIDGE methods\n"},"files":[{"filename":"src\/java.base\/share\/classes\/jdk\/internal\/classfile\/impl\/verifier\/VerifierImpl.java"},{"filename":"test\/jdk\/jdk\/classfile\/VerifierSelfTest.java"}],"sha":"f365a607878e9b7755a3b5e749e7f6f40ad73a00"}]
