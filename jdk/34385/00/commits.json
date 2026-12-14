@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399859: Reduce the bytecode size of HashMap.computeIfAbsent below FreqInlineSize"},"files":[{"filename":"src\/java.base\/share\/classes\/java\/util\/HashMap.java"},{"filename":"test\/micro\/org\/openjdk\/bench\/java\/util\/HashMapComputeIfAbsent.java"}],"sha":"3eccba6142de7596852ad54e7eed80de9d011429"}]
