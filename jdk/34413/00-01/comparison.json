@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -103,6 +103,0 @@\n-    @Test\n-    @IR(failOn = { IRNode.LOAD, IRNode.MEMBAR})\n-    static int foldLazyMapHashCode() {\n-        return LAZY_MAP.hashCode();\n-    }\n-\n","filename":"test\/hotspot\/jtreg\/compiler\/stable\/LazyConstantsIrTest.java","additions":0,"deletions":6,"binary":false,"changes":6,"status":"modified"}]}
