@@ -1,0 +1,1 @@
+[{"commit":{"message":"Simplify pd_clone_node to squaring and drop iRegUL2I2L"},"files":[{"filename":"src\/hotspot\/cpu\/aarch64\/aarch64.ad"},{"filename":"test\/hotspot\/jtreg\/compiler\/c2\/aarch64\/TestUnsignedMultiplyLong.java"},{"filename":"test\/micro\/org\/openjdk\/bench\/vm\/compiler\/UnsignedMultiplyLong.java"}],"sha":"ed7e98f3ba5cf19ed31af7d039cd49cc41291519"}]
