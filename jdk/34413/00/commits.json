@@ -1,0 +1,1 @@
+[{"commit":{"message":"Remove lazy map hashCode caching"},"files":[{"filename":"src\/java.base\/share\/classes\/java\/util\/LazyCollections.java"},{"filename":"test\/jdk\/java\/lang\/LazyConstant\/LazyMapTest.java"}],"sha":"d1bb0270b37100269146bc8ebb4f72f694189974"}]
