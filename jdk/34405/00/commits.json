@@ -1,0 +1,1 @@
+[{"commit":{"message":"8396832: Failed NamedSignature initialization leaves partially updated signing or verification state"},"files":[{"filename":"src\/java.base\/share\/classes\/sun\/security\/provider\/NamedSignature.java"},{"filename":"test\/jdk\/sun\/security\/provider\/DSA\/FailedInitPreservesKey.java"}],"sha":"17d2ca4b91933b815d0facdc3c2c0e80056e9b1a"}]
