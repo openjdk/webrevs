@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -360,2 +360,2 @@\n-    common.boot_jdk_version = \"11.0.30\";\n-    common.boot_jdk_buildnumber = \"7\";\n+    common.boot_jdk_version = \"11.0.33.1\";\n+    common.boot_jdk_buildnumber = \"4\";\n","filename":"make\/conf\/jib-profiles.js","additions":2,"deletions":2,"binary":false,"changes":4,"status":"modified"}]}
