@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400049: Roll back JDK-8394716: SetExtensionEventCallback should not enable the event"},"files":[{"filename":"src\/hotspot\/share\/prims\/jvmti.xml"}],"sha":"beb6340668ff9091cc5462a6b8de7bccab814707"}]
