@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -26,1 +26,1 @@\n- * @bug 8225056\n+ * @bug 8225056 8399857\n","filename":"test\/hotspot\/jtreg\/runtime\/sealedClasses\/SealedUnnamedModuleTest.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
