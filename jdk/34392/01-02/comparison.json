@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -31,1 +31,1 @@\n-\/\/ Percentage signs (which are legal in class name) should be preserved in\n+\/\/ Percentage signs (which are legal in class names in the VM) should be preserved in\n","filename":"test\/hotspot\/jtreg\/runtime\/sealedClasses\/planets\/Mars.jcod","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
