@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -698,0 +698,1 @@\n+                    \/\/ If the PR is updated with a different backport title, previously inherited trailers are retained.\n","filename":"bots\/pr\/src\/main\/java\/org\/openjdk\/skara\/bots\/pr\/CheckWorkItem.java","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
