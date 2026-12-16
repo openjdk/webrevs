@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -246,1 +246,1 @@\n-        textNode.caretShapeProperty().addListener(observable -> {\n+        registerInvalidationListener(textNode.caretShapeProperty(), observable -> {\n","filename":"modules\/javafx.controls\/src\/main\/java\/javafx\/scene\/control\/skin\/TextFieldSkin.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
