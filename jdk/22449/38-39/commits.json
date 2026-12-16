@@ -1,0 +1,1 @@
+[{"commit":{"message":"stress narrowing with both guard and comparison"},"files":[{"filename":"src\/hotspot\/share\/opto\/loopnode.cpp"},{"filename":"src\/hotspot\/share\/opto\/loopnode.hpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/loopopts\/TestIntCountedLoopLongLimitDeopt.java"}],"sha":"f12e719beca9aabc8feb58064c0c306c49fad759"}]
