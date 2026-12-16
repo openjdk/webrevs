@@ -1,0 +1,1 @@
+[{"commit":{"message":"Optimize toHexDigits(long, int)"},"files":[{"filename":"src\/java.base\/share\/classes\/java\/util\/HexFormat.java"},{"filename":"test\/jdk\/java\/util\/HexFormat\/HexFormatTest.java"},{"filename":"test\/micro\/org\/openjdk\/bench\/java\/util\/HexFormatBench.java"}],"sha":"5ca55f44bc9b2af4594cd8c52376a79118bfd525"}]
