@@ -1,0 +1,1 @@
+[{"commit":{"message":"Add an isprint overload for jchar"},"files":[{"filename":"src\/hotspot\/share\/oops\/typeArrayKlass.cpp"},{"filename":"src\/hotspot\/share\/runtime\/fieldDescriptor.cpp"},{"filename":"src\/hotspot\/share\/runtime\/sharedRuntime.cpp"},{"filename":"src\/hotspot\/share\/utilities\/globalDefinitions.hpp"}],"sha":"a9b9345432906cc66a6aa687308842e21217e92a"}]
