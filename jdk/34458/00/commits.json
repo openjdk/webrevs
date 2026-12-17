@@ -1,0 +1,1 @@
+[{"commit":{"message":"Backport 042a289512cad3433f3fcb3ca57a3abbd503fb3b"},"files":[{"filename":"src\/hotspot\/share\/opto\/escape.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/valhalla\/valuetypes\/TestFlatEscapeState.java"}],"sha":"c65d679ae27e035a79f88400d46d1eca213cfdf4"}]
