@@ -1,0 +1,1 @@
+[{"commit":{"message":"Cut exception event record strings at UTF-8 boundaries"},"files":[{"filename":"src\/hotspot\/share\/utilities\/events.cpp"},{"filename":"test\/hotspot\/gtest\/utilities\/test_events.cpp"}],"sha":"ffc332cc7221fb58dce02347505a96e2da8745a9"}]
