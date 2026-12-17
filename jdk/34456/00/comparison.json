@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -1199,0 +1199,1 @@\n+    _carrier_thread.release(oop_storage());\n","filename":"src\/hotspot\/share\/services\/threadService.cpp","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
