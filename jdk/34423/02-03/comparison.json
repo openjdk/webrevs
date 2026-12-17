@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -787,1 +787,1 @@\n-            short pair = HexDigits.digitPair((byte)(value), ucase);\n+            short pair = HexDigits.digitPair((byte)value, ucase);\n","filename":"src\/java.base\/share\/classes\/java\/util\/HexFormat.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
