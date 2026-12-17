@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400394: Unable to declare max code attributes"},"files":[{"filename":"src\/hotspot\/share\/classfile\/classFileParser.cpp"},{"filename":"test\/hotspot\/jtreg\/runtime\/classFileParserBug\/MaxCodeAttributes.java"}],"sha":"570d1ec8986bc8fe53323dd519dcb9367047af39"}]
