@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400395: PKCS12 getEntry fails unchecked for missing or mismatched certificate chains"},"files":[{"filename":"src\/java.base\/share\/classes\/sun\/security\/pkcs12\/PKCS12KeyStore.java"},{"filename":"test\/jdk\/java\/security\/KeyStore\/PKCS12\/PKCS12GetEntryChainUnchecked.java"}],"sha":"a2de79cd5308323efbef3d99241e15a2ac979630"}]
