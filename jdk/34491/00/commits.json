@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399839: Miscompilation of some switch case on patterns containing records with array types"},"files":[{"filename":"src\/jdk.compiler\/share\/classes\/com\/sun\/tools\/javac\/comp\/TransPatterns.java"},{"filename":"test\/langtools\/tools\/javac\/patterns\/ArrayAsRecordComponent.java"}],"sha":"e72a67dda93061b5e36cca3c4a4e2670f6c792a7"}]
