@@ -1,0 +1,1 @@
+[{"commit":{"message":"8398490: x86_64 Math.pow intrinsic returns wrong sign for pow(-0.0, y) and pow(-Infinity, y) when -2^52 < y < -2^51\n\nSigned-off-by: jonghoonpark <dev@jonghoonpark.com>"},"files":[{"filename":"src\/hotspot\/cpu\/x86\/stubGenerator_x86_64_pow.cpp"},{"filename":"test\/jdk\/java\/lang\/Math\/PowTests.java"}],"sha":"05ef75ec54ea786380d27d0a808b3ab6359fbbd1"}]
