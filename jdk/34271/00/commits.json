@@ -1,0 +1,1 @@
+[{"commit":{"message":"Fix incorrect vector length selection in the array hashCode intrinsic"},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/c2_MacroAssembler_riscv.cpp"}],"sha":"fcfcf68a66b70e6774b79b2e8341665271f94e17"}]

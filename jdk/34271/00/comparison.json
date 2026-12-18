@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -1874,1 +1874,1 @@\n-  vsetvli(consumed, cnt, Assembler::e32, Assembler::m2);\n+  vsetvli(consumed, zr, Assembler::e32, Assembler::m2);\n","filename":"src\/hotspot\/cpu\/riscv\/c2_MacroAssembler_riscv.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
