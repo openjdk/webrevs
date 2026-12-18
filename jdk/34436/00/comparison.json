@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -474,1 +474,1 @@\n-                  (100 - _size_policy->mutator_time_percent()),\n+                  (1.0 - _size_policy->mutator_time_percent()) * 100.0,\n","filename":"src\/hotspot\/share\/gc\/parallel\/parallelScavengeHeap.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
