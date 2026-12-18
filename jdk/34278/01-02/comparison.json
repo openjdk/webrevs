@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -222,0 +222,1 @@\n+        FreeLibrary(hModule);\n@@ -231,0 +232,1 @@\n+            FreeLibrary(hModule);\n@@ -240,0 +242,1 @@\n+        FreeLibrary(hModule);\n","filename":"src\/jdk.crypto.cryptoki\/windows\/native\/libj2pkcs11\/p11_md.c","additions":3,"deletions":0,"binary":false,"changes":3,"status":"modified"}]}
