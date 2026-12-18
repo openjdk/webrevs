@@ -1,0 +1,1 @@
+[{"commit":{"message":"8399496: C2: Vector rotate degeneration reuses an IGVN-killed node"},"files":[{"filename":"src\/hotspot\/share\/opto\/vectornode.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/vectorization\/TestDegenerateVectorRotateMaskedCount.java"}],"sha":"a3226355934b694fbb62bd122d5e2bd8d7de26d5"}]
