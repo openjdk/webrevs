@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400231: PPC64: Remove postalloc expansion from long and pointer constant loads"},"files":[{"filename":"src\/hotspot\/cpu\/ppc\/ppc.ad"},{"filename":"src\/hotspot\/share\/opto\/constantTable.hpp"}],"sha":"de24532f13bb823d089bcc5a8229c35568a08677"}]
