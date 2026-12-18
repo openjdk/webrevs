@@ -1,0 +1,1 @@
+[{"commit":{"message":"Use std::abs in the os random test, now fabsd is gone"},"files":[{"filename":"test\/hotspot\/gtest\/runtime\/test_os.cpp"}],"sha":"076e4ce6f30230a4846cfa92ca8b35687d0f3847"}]
