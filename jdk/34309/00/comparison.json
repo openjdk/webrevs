@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -591,0 +591,3 @@\n+  \/\/ Full GC leaves the young generation empty, so discard the previous survivor\n+  \/\/ age distribution.\n+  _survivors_age_table.clear();\n","filename":"src\/hotspot\/share\/gc\/g1\/g1Policy.cpp","additions":3,"deletions":0,"binary":false,"changes":3,"status":"modified"}]}
