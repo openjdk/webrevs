@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -75,1 +75,0 @@\n-  caps.can_support_virtual_threads = 1;\n","filename":"test\/hotspot\/jtreg\/serviceability\/jvmti\/vthread\/NotifyFramePopHeapTest\/libNotifyFramePopHeapTest.cpp","additions":0,"deletions":1,"binary":false,"changes":1,"status":"modified"}]}
