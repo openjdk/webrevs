@@ -1,0 +1,1 @@
+[{"commit":{"message":"8331322: G1 possibly reinitializes G1HeapRegion superfluously during humongous allocation"},"files":[{"filename":"src\/hotspot\/share\/gc\/g1\/g1CollectedHeap.cpp"},{"filename":"src\/hotspot\/share\/gc\/g1\/g1CollectedHeap.hpp"},{"filename":"src\/hotspot\/share\/gc\/g1\/g1FullGCCompactTask.cpp"}],"sha":"d4b0bdca1761a56f1bc3124df8231e8af83a5be8"}]
