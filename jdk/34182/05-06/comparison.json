@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -92,1 +92,1 @@\n-\tnewVal = 2;\n+        newVal = 2;\n","filename":"test\/hotspot\/jtreg\/compiler\/c2\/aarch64\/Test8398834.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
