@@ -1,0 +1,1 @@
+[{"commit":{"message":"Move Guard::verify() from a member function to a static function\nthat takes a const void* to correct UB when 'this' is not readable."},"files":[{"filename":"src\/hotspot\/share\/memory\/guardedMemory.cpp"},{"filename":"src\/hotspot\/share\/memory\/guardedMemory.hpp"}],"sha":"5d8fecf88eb3cc6208388a39768f814ac489dcf4"}]
