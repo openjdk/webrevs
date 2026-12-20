@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -471,1 +471,1 @@\n-    DEBUG_ONLY(nmethod* nm = _cb->as_nmethod_or_null());\n+    DEBUG_ONLY(nmethod* nm = (_cb != nullptr) ? _cb->as_nmethod_or_null() : nullptr);\n","filename":"src\/hotspot\/cpu\/ppc\/frame_ppc.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
