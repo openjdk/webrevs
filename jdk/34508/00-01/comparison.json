@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -28,0 +28,1 @@\n+\n@@ -30,0 +31,1 @@\n+ * @requires vm.compiler1.enabled\n@@ -37,0 +39,1 @@\n+ * @requires vm.compiler2.enabled\n","filename":"test\/hotspot\/jtreg\/runtime\/ArrayReceiverTypeChecks\/TestArrayReceiverTypeChecks.java","additions":3,"deletions":0,"binary":false,"changes":3,"status":"modified"}]}
