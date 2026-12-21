@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400668: [PPC64] use indirect memory operand for all atomic nodes"},"files":[{"filename":"src\/hotspot\/cpu\/ppc\/gc\/shenandoah\/shenandoah_ppc.ad"},{"filename":"src\/hotspot\/cpu\/ppc\/ppc.ad"}],"sha":"19e15c20a92a0d7babc00ac14dcbb551754f26f8"}]
