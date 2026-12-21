@@ -1,0 +1,1 @@
+[{"commit":{"message":"Keep g_uabs in the copy stubs\n\ng_uabs is total and std::abs is not; replacing one with the other\nonly because the arguments happen to be small reads oddly."},"files":[{"filename":"src\/hotspot\/cpu\/aarch64\/stubGenerator_aarch64.cpp"},{"filename":"src\/hotspot\/cpu\/riscv\/stubGenerator_riscv.cpp"}],"sha":"9de540a116b2288fb19c1017f3d664f6554a517a"}]
