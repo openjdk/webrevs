@@ -1,0 +1,1 @@
+[{"commit":{"message":"* make Min\/MaxHeapFreeRatio calculation similar to G1 - assume that the space for it is used.\n* cleanup"},"files":[{"filename":"src\/hotspot\/share\/gc\/serial\/serialHeap.cpp"},{"filename":"src\/hotspot\/share\/gc\/serial\/tenuredGeneration.cpp"}],"sha":"fe6fe59b14fc3268c25b67d773c5808c9f573b08"}]
