@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400654: Skip DTD internal subsets without treating literals as markup"},"files":[{"filename":"src\/java.xml\/share\/classes\/com\/sun\/org\/apache\/xerces\/internal\/impl\/XMLDTDScannerImpl.java"},{"filename":"test\/jaxp\/javax\/xml\/jaxp\/unittest\/parsers\/SkipDtdPreservesDocument.java"}],"sha":"594573f865bd5d9e48e215bc69cf47a8c0a0c05b"}]
