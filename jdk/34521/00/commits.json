@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400652: RISC-V: Detect RVA23U64 profile via Linux hwprobe"},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/vm_version_riscv.hpp"},{"filename":"src\/hotspot\/os_cpu\/linux_riscv\/riscv_hwprobe.cpp"}],"sha":"5e739a14cf8f6d7ae4402096d9ec4743171bdec8"}]
