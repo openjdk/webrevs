@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -792,1 +792,1 @@\n-  UndefinedRegionIndex = RegionCount;\n+  UndefinedRegionIndex = checked_cast<uint32_t>(RegionCount + 1);\n","filename":"src\/hotspot\/share\/gc\/shenandoah\/shenandoahHeapRegion.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
