@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -510,1 +510,1 @@\n-      DEBUG_CFLAGS_JVM=\"-fpic -mcmodel=large\"\n+      DEBUG_CFLAGS_JVM=\"$DEBUG_CFLAGS_JVM -fpic -mcmodel=large\"\n","filename":"make\/autoconf\/flags-cflags.m4","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
