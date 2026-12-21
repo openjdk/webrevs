@@ -1,0 +1,1 @@
+[{"commit":{"message":"Debug: mark high 4 bytes of 8 bytes stack slots containing spilled 32 bits values"},"files":[{"filename":"src\/hotspot\/cpu\/aarch64\/macroAssembler_aarch64.cpp"},{"filename":"src\/hotspot\/cpu\/x86\/macroAssembler_x86.cpp"},{"filename":"src\/hotspot\/share\/asm\/macroAssembler_common.cpp"}],"sha":"1eaecdb63c309ecc978eeebaf9e0f246b667569b"}]
