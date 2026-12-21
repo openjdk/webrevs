@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -5185,1 +5185,1 @@\n-    private static final BigInteger[] FIVE_TO_2_TO = new BigInteger[16 + 1];\n+    private static final BigInteger[] FIVE_TO_2_TO = new BigInteger[10 + 1];\n","filename":"src\/java.base\/share\/classes\/java\/math\/BigDecimal.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
