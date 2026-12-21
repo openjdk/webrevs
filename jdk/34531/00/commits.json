@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400389: C2: Disabling UseVectorizedHashCodeIntrinsic is ignored on CPUs with AVX2"},"files":[{"filename":"src\/hotspot\/cpu\/x86\/vm_version_x86.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/arguments\/TestDisableVectorizedHashCodeIntrinsic.java"}],"sha":"bb40d1385ddd04d3c5825db681e5a9d75e5d86bd"}]
