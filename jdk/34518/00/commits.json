@@ -1,0 +1,1 @@
+[{"commit":{"message":"8389307: C1: remove remaining patch_verified_entry support"},"files":[{"filename":"src\/hotspot\/cpu\/aarch64\/c1_MacroAssembler_aarch64.cpp"},{"filename":"src\/hotspot\/cpu\/riscv\/c1_MacroAssembler_riscv.cpp"}],"sha":"9875fd9a17011b5981a494b9951733635fa110e6"}]
