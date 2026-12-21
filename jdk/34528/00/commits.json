@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400663: JVMTI GetSystemProperties frees invalid pointers when an allocation fails"},"files":[{"filename":"src\/hotspot\/share\/prims\/jvmtiEnv.cpp"}],"sha":"177dc3743bbfee912ca73862e4ca349ecf57a2ce"}]
