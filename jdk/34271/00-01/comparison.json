@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -1874,0 +1874,2 @@\n+  \/\/ The precomputed powers of 31 require a full stride. Use zr to request VLMAX\n+  \/\/ since using cnt as AVL may yield a smaller vl when VLMAX < cnt < 2 * VLMAX.\n","filename":"src\/hotspot\/cpu\/riscv\/c2_MacroAssembler_riscv.cpp","additions":2,"deletions":0,"binary":false,"changes":2,"status":"modified"}]}
