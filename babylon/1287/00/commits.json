@@ -1,0 +1,1 @@
+[{"commit":{"message":"[hat] Add precedence for tile operations"},"files":[{"filename":"hat\/backends\/ffi\/cuda\/src\/main\/java\/hat\/backend\/ffi\/CudaHATKernelBuilder.java"},{"filename":"hat\/core\/src\/main\/java\/hat\/dialect\/ArithMathOps.java"},{"filename":"hat\/tests\/src\/main\/java\/hat\/test\/TestTileAPI.java"}],"sha":"d3659992acf5c2c2375f78203b50696bce58edfd"}]
