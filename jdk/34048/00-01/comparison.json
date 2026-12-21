@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -441,1 +441,1 @@\n-    assert(is_aligned(hs_bytes, BytesPerLong), \"must be 8-byte aligned\");\n+    assert(is_aligned(hs_bytes, HeapWordSize), \"must be HeapWord aligned\");\n","filename":"src\/hotspot\/share\/opto\/runtime.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
