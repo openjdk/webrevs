@@ -1,0 +1,1 @@
+[{"commit":{"message":"Backport 4416b8a241519fe32d29edbbf42a991999b7e72a"},"files":[{"filename":"src\/hotspot\/share\/opto\/mulnode.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/c2\/TestOffHeapLongMask.java"}],"sha":"2f7cb095cbb62422545582153cd2a4154dfdd59e"}]
