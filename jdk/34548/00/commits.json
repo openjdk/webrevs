@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400762\n\nHi all,\n\n  please review this fix for 32 bit systems due to wrong cast\n\nTesting: gha\n\nThanks,\n  Thomas"},"files":[{"filename":"src\/hotspot\/share\/gc\/shared\/gcTraceSend.cpp"}],"sha":"2b8530d355bf5875b5635898394ccccf39823da9"}]
