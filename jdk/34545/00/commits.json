@@ -1,0 +1,1 @@
+[{"commit":{"message":"ConstraintCast should use higher_equal_types"},"files":[{"filename":"src\/hotspot\/share\/opto\/loopopts.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/loopopts\/TestSinkNodeWithOopToRawCheckCastUse.java"}],"sha":"1d9c76943cc2f7d98c3cd03cf7323eff28a78c7a"}]
