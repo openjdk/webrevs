@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400836: JVMTI: MultipleStackTracesCollector::allocate_and_fill_stacks() may dereference nullptr"},"files":[{"filename":"src\/hotspot\/share\/prims\/jvmtiEnvBase.cpp"}],"sha":"318432f080008ef70b88a2347b93ddcc64702a5c"}]
