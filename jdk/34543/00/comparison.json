@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -280,0 +280,1 @@\n+  if (breakAtEntry) ebreak();\n","filename":"src\/hotspot\/cpu\/riscv\/c1_MacroAssembler_riscv.cpp","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
