@@ -1,0 +1,1 @@
+[{"commit":{"message":"8397449: Bytecode generation of reflectable lambdas omits bridge methods"},"files":[{"filename":"src\/jdk.incubator.code\/share\/classes\/jdk\/incubator\/code\/bytecode\/impl\/LambdaExpansionTransformer.java"},{"filename":"test\/jdk\/jdk\/incubator\/code\/bytecode\/TestLambdaBridges.java"}],"sha":"a5c4908e25960573f5a26133c5ca1803f8dc3aa0"}]
