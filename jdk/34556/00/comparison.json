@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -741,0 +741,3 @@\n+class name java\/security\/SecureClassLoader\n+header extends java\/lang\/ClassLoader flags 21 runtimeAnnotations @Ljdk\/internal\/vm\/annotation\/AOTSafeClassInitializer;\n+\n","filename":"src\/jdk.compiler\/share\/data\/symbols\/java.base-S.sym.txt","additions":3,"deletions":0,"binary":false,"changes":3,"status":"modified"}]}
