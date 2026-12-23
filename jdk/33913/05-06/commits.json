@@ -1,0 +1,1 @@
+[{"commit":{"message":"Revert \"Extend to non-zero constant\""},"files":[{"filename":"src\/hotspot\/share\/opto\/subnode.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/c2\/irTests\/TestUnsignedComparison.java"}],"sha":"bc2f2adaba77de501c552a323670d185f525cffc"}]
