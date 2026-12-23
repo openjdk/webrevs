@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -3528,0 +3528,1 @@\n+\/\/ Clobbers the mask register v0.\n","filename":"src\/hotspot\/cpu\/riscv\/c2_MacroAssembler_riscv.cpp","additions":1,"deletions":0,"binary":false,"changes":1,"status":"modified"}]}
