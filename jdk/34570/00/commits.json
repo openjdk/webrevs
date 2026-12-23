@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400972: JFR: JfrJavaArguments may leak Symbol reference count"},"files":[{"filename":"src\/hotspot\/share\/jfr\/jni\/jfrJavaCall.cpp"},{"filename":"src\/hotspot\/share\/jfr\/jni\/jfrJavaCall.hpp"}],"sha":"b99d30b0d2cf655a730f9712823c5f321327907c"}]
