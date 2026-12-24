@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -367,1 +367,1 @@\n-    \/\/ We wait under producer lock to stop other producers from \n+    \/\/ We wait under producer lock to stop other producers from\n","filename":"src\/hotspot\/share\/logging\/logAsyncWriter.cpp","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
