@@ -1,0 +1,1 @@
+[{"commit":{"message":"Pin the load below the typeArray_guard"},"files":[{"filename":"src\/hotspot\/share\/opto\/library_call.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/arraycopy\/TestRefinedLoadFloatingAboveObjArrayGuard.java"}],"sha":"595974adaa4f081f0784e6a2ecec2192852cdfe9"}]
