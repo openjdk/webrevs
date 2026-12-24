@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -46,1 +46,1 @@\n- * @requires vm.gc.Z & (vm.simpleArch == \"x64\" | vm.simpleArch == \"aarch64\" | vm.simpleArch == \"ppc64le\" | vm.simpleArch == \"s390x\")\n+ * @requires vm.gc.Z\n","filename":"test\/hotspot\/jtreg\/compiler\/gcbarriers\/TestZGCBarrierElision.java","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
