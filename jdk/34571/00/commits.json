@@ -1,0 +1,1 @@
+[{"commit":{"message":"Backport 764f0b68f403f4ace6dc8c5bc3db950619325169"},"files":[{"filename":"src\/hotspot\/share\/runtime\/continuationFreezeThaw.cpp"},{"filename":"src\/hotspot\/share\/runtime\/objectMonitor.cpp"},{"filename":"test\/jdk\/java\/lang\/Thread\/virtual\/stress\/WaitReentry.java"}],"sha":"b5e88aa0b36526aa29c2d33292ae9c84dc679fd7"}]
