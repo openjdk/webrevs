@@ -1,0 +1,1 @@
+[{"commit":{"message":"Backport 79356f8ec65316bed52b6179b888256f1dc19ffd"},"files":[{"filename":"src\/hotspot\/share\/opto\/loopopts.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/loopopts\/TestSinkNodeWithOopToRawCheckCastUse.java"}],"sha":"0ba6c2002d147b32bd3666ef19460ec85fca8e31"}]
