@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400773: C2: fatal error: should have found raw mem Proj in PhaseMacroExpand::expand_initialize_membar"},"files":[{"filename":"src\/hotspot\/share\/opto\/macro.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/macronodes\/TestInitializeBeforeDeadCode.java"}],"sha":"43c8e078c7eb57c7a353fbd74f6849f5429d29ca"}]
