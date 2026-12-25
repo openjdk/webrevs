@@ -1,0 +1,1 @@
+[{"commit":{"message":"8649: VM Operations rule displays an empty table when fewer than five operations are recorded"},"files":[{"filename":"core\/org.openjdk.jmc.flightrecorder.rules.jdk\/src\/main\/java\/org\/openjdk\/jmc\/flightrecorder\/rules\/jdk\/latency\/VMOperationRule.java"}],"sha":"2ed2ebe93d00d3bfe3840c05af1285e107885633"}]
