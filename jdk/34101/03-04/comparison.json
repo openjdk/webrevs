@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -30,1 +30,2 @@\n- * @requires os.arch == \"riscv64\" & vm.cpu.features ~= \".*zbb.*\"\n+ * @requires os.arch == \"riscv64\" & vm.compiler2.enabled\n+ * @requires vm.cpu.features ~= \".*zbb.*\"\n","filename":"test\/hotspot\/jtreg\/compiler\/c2\/riscv64\/TestXnor.java","additions":2,"deletions":1,"binary":false,"changes":3,"status":"modified"}]}
