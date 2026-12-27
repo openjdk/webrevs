@@ -1,0 +1,1 @@
+[{"commit":{"message":"fix JDK-8401091"},"files":[{"filename":"src\/hotspot\/share\/opto\/compile.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/inlining\/TestIncrementalInliningWithZeroStressSeed.java"}],"sha":"81abe5fd46c7b27d17ade2d27bd289390194acc2"}]
