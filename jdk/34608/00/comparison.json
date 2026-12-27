@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -5049,0 +5049,1 @@\n+            sltu(Rhi_ab, Rm, t0);\n@@ -5051,0 +5052,1 @@\n+            orr(t0, t0, Rhi_ab);\n","filename":"src\/hotspot\/cpu\/riscv\/stubGenerator_riscv.cpp","additions":2,"deletions":0,"binary":false,"changes":2,"status":"modified"}]}
