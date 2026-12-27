@@ -1,0 +1,1 @@
+[{"commit":{"message":"8400615: LibraryCallKit::inline_profileBoolean emits exact uncommon traps after recompilation cutoff"},"files":[{"filename":"src\/hotspot\/share\/opto\/library_call.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/uncommontrap\/TestProfileBooleanRecompileCutoff.java"}],"sha":"fe4ee87a7d8843c76ef78c9923b8053d61a77507"}]
