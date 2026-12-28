@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -1991,1 +1991,1 @@\n-  if (off->is_Con() && !Immediate::is_simm20(off->get_long())) {\n+  if (!off->is_Con() || !Immediate::is_simm20(off->get_long())) {\n","filename":"src\/hotspot\/cpu\/s390\/s390.ad","additions":1,"deletions":1,"binary":false,"changes":2,"status":"modified"}]}
