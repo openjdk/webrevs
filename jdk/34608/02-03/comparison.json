@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -5048,1 +5048,1 @@\n-            cad(Rm, Rm, t0, Rhi_ab);\n+            cad(Rm, Rm, t0, Ra);\n@@ -5050,1 +5050,1 @@\n-            orr(t0, t0, Rhi_ab);\n+            orr(t0, t0, Ra);\n","filename":"src\/hotspot\/cpu\/riscv\/stubGenerator_riscv.cpp","additions":2,"deletions":2,"binary":false,"changes":4,"status":"modified"}]}
