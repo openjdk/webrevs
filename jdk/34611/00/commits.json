@@ -1,0 +1,1 @@
+[{"commit":{"message":"8394904: [PPC64] Interpreter and C1 return wrong instanceof result for classes with >= 64 secondary supers"},"files":[{"filename":"src\/hotspot\/cpu\/ppc\/macroAssembler_ppc.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/types\/TestManySecondarySupers.java"}],"sha":"6ca4d6d4de28af0dcd7f46fc65cb46af8ee7ee00"}]
