@@ -1,0 +1,1 @@
+[{"commit":{"message":"Replace the RVV spill overlap regression test with a gtest"},"files":[{"filename":"test\/hotspot\/gtest\/riscv\/test_assembler_riscv.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/c2\/riscv64\/TestVectorSpillStackCopyOverlap.java"}],"sha":"37ef31f66a797d0084142b13ccb945abd0b2f95d"}]
