@@ -1,0 +1,1 @@
+[{"commit":{"message":"Use xor-shift in register benchmarks and test shift-mask canonicalization"},"files":[{"filename":"test\/hotspot\/jtreg\/compiler\/c2\/aarch64\/TestUnsignedMultiplyLong.java"},{"filename":"test\/micro\/org\/openjdk\/bench\/vm\/compiler\/UnsignedMultiplyLong.java"}],"sha":"c1a72c93487775121f7b5e537a898f9eb470f6ea"}]
