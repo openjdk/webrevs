@@ -1,0 +1,1 @@
+[{"commit":{"message":"C1: Reading a[i % 4] when i is -1 can return 10 instead of throwing ArrayIndexOutOfBoundsException"},"files":[{"filename":"src\/hotspot\/share\/c1\/c1_RangeCheckElimination.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/c1\/Test8401115.java"}],"sha":"30261e4cf285bdc70568502c3e09974cdaf894ed"}]
