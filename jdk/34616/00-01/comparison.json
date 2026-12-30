@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -6934,3 +6934,1 @@\n-    __ addw($dst$$Register,\n-            $src1$$Register,\n-            $src2$$Register);\n+    __ addw($dst$$Register, $src1$$Register, $src2$$Register);\n","filename":"src\/hotspot\/cpu\/riscv\/riscv.ad","additions":1,"deletions":3,"binary":false,"changes":4,"status":"modified"}]}
