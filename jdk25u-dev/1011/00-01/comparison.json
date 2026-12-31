@@ -1,0 +1,1 @@
+{"files":[{"patch":"@@ -922,3 +922,1 @@\n-                        FFDHE_4096,\n-                        FFDHE_6144,\n-                        FFDHE_8192,\n+                        FFDHE_4096\n","filename":"src\/java.base\/share\/classes\/sun\/security\/ssl\/NamedGroup.java","additions":1,"deletions":3,"binary":false,"changes":4,"status":"modified"}]}
