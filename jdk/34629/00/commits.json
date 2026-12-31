@@ -1,0 +1,1 @@
+[{"commit":{"message":"Crash in ResolvedMethodTable::grow after removing a private static method via retransformation"},"files":[{"filename":"src\/hotspot\/share\/prims\/resolvedMethodTable.cpp"},{"filename":"test\/jdk\/java\/lang\/instrument\/RedefineAddDeleteMethod\/DeleteMethodHandle\/Test8401124.java"}],"sha":"b4784457f3ee1bbb82415eabbbf90f8d48881366"}]
