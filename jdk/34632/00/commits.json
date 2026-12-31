@@ -1,0 +1,1 @@
+[{"commit":{"message":"8401198: C2: RISC-V: a vector rotation by a constant that is 0 modulo the lane size emits no code and leaves the result register unwritten; wrong result"},"files":[{"filename":"src\/hotspot\/cpu\/riscv\/riscv_v.ad"}],"sha":"b3b61bf4805768fb58f44d4141e2c23033fec448"}]
