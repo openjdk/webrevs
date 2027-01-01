@@ -1,0 +1,1 @@
+[{"commit":{"message":"8401282: C2: Incorrect memory dependency in vectorizedHashCode for UTF-16 byte arrays"},"files":[{"filename":"src\/hotspot\/share\/opto\/library_call.cpp"},{"filename":"test\/hotspot\/jtreg\/compiler\/intrinsics\/TestArraysHashCode.java"}],"sha":"581cdb6169f994a33c3c08f4d6af401251ad2264"}]
